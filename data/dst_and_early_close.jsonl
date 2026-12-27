@@ -1,0 +1,10 @@
+{"event_id":"w1","kind":"trade","ts":"2024-01-08T13:30:00.000Z","symbol":"TEST","price":"1.00","size":99}
+{"event_id":"w2","kind":"trade","ts":"2024-01-08T14:30:00.000Z","symbol":"TEST","price":"20.00","size":10}
+{"event_id":"w3","kind":"trade","ts":"2024-01-08T20:59:59.999Z","symbol":"TEST","price":"20.50","size":10}
+{"event_id":"e1","kind":"trade","ts":"2024-07-03T13:30:00.000Z","symbol":"TEST","price":"30.00","size":10}
+{"event_id":"e2","kind":"trade","ts":"2024-07-03T16:59:59.999Z","symbol":"TEST","price":"30.25","size":15}
+{"event_id":"e3","kind":"trade","ts":"2024-07-03T17:00:00.000Z","symbol":"TEST","price":"99.00","size":99}
+{"event_id":"s1","kind":"trade","ts":"2024-07-08T13:29:59.999Z","symbol":"TEST","price":"1.00","size":99}
+{"event_id":"s2","kind":"trade","ts":"2024-07-08T13:30:00.000Z","symbol":"TEST","price":"40.00","size":20}
+{"event_id":"s3","kind":"trade","ts":"2024-07-08T19:59:59.999Z","symbol":"TEST","price":"40.75","size":10}
+{"event_id":"s4","kind":"trade","ts":"2024-07-08T20:00:00.000Z","symbol":"TEST","price":"99.00","size":99}

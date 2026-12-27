@@ -1,0 +1,10 @@
+{"event_id":"pre","kind":"trade","ts":"2024-01-08T14:29:59.999Z","symbol":"ACME","price":"8.00","size":500}
+{"event_id":"a1","kind":"trade","ts":"2024-01-08T14:30:00.000Z","symbol":"ACME","price":"10.10","size":100}
+{"event_id":"a2","kind":"trade","ts":"2024-01-08T14:30:00.000Z","symbol":"ACME","price":"10.20","size":50}
+{"event_id":"a1","kind":"trade","ts":"2024-01-08T14:30:00.000Z","symbol":"ACME","price":"10.10","size":100}
+{"event_id":"a3","kind":"trade","ts":"2024-01-08T16:15:00.000Z","symbol":"ACME","price":"99.99","size":1000}
+{"event_id":"a4","kind":"trade","ts":"2024-01-08T18:00:00.000Z","symbol":"ACME","price":"0.01","size":999}
+{"event_id":"a5","kind":"trade","ts":"2024-01-08T20:59:59.999Z","symbol":"ACME","price":"10.30","size":150}
+{"event_id":"post","kind":"trade","ts":"2024-01-08T21:00:00.000Z","symbol":"ACME","price":"12.00","size":500}
+{"event_id":"c1","kind":"correct","ts":"2024-01-08T21:02:00.000Z","ref":"a3","price":"10.05","size":100}
+{"event_id":"x1","kind":"cancel","ts":"2024-01-08T21:03:00.000Z","ref":"a4"}
