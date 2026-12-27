@@ -60,4 +60,4 @@ Phoenix stays on UTC-7. New York changes clocks. A fixed 7:30 AM Phoenix filter 
 
 The open counts. The close does not. [The boundary tape](data/dst_and_early_close.jsonl) puts trades one millisecond apart across the cutoff. The calendar covers weekdays and a single early close on 2024-07-03. It has no holiday schedule.
 
-[Riley Lenahan](https://lenahan.systems) · [GitHub](https://github.com/rillenahan1234)
+[Riley Lenahan](https://rillenahan1234.github.io/lenahan-systems/) · [GitHub](https://github.com/rillenahan1234)
